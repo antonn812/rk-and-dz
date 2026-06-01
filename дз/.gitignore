@@ -1,0 +1,16 @@
+*.user
+*.suo
+*.db
+*.ipch
+*.log
+*.tlog
+*.recipe
+*.ilk
+*.pdb
+*.exe
+.vs/
+x64/
+Debug/
+Release/
+data*.txt
+processed_data*.txt
